@@ -56,3 +56,18 @@ The program uses these functions to demonstrate different graphical shapes and c
 17. Wait for a key press using `getch()`.
 18. Close the graphics system using `closegraph()`.
 19. Stop the program.
+
+
+
+## 4. Flowchart
+
+```mermaid
+flowchart TD
+    A([Start]) --> B[Initialize Graphics]
+    B --> C[Set Background and Drawing Color]
+    C --> D[Draw Basic Shapes]
+    D --> E[Fill Shape and Display Text]
+    E --> F[Display Maximum X and Y Coordinates]
+    F --> G[Close Graphics]
+    G --> H([Stop])
+```
