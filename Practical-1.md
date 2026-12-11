@@ -33,3 +33,26 @@ This program demonstrates different graphics functions:
 - **closegraph():** Closes the graphics mode.
 
 The program uses these functions to demonstrate different graphical shapes and colors on the screen.
+
+
+## 3. Algorithm
+
+1. Start the program.
+2. Include the required header files.
+3. Declare the graphics driver and graphics mode variables.
+4. Initialize the graphics system using `initgraph()`.
+5. Set the background color using `setbkcolor()`.
+6. Clear the graphics screen using `cleardevice()`.
+7. Set the drawing color using `setcolor()`.
+8. Draw a pixel using `putpixel()`.
+9. Draw a line using `line()`.
+10. Draw a rectangle using `rectangle()`.
+11. Draw a circle using `circle()`.
+12. Draw an ellipse using `ellipse()`.
+13. Draw an arc using `arc()`.
+14. Set the fill style and fill the required area.
+15. Display text using `outtextxy()`.
+16. Display the maximum X and Y coordinates.
+17. Wait for a key press using `getch()`.
+18. Close the graphics system using `closegraph()`.
+19. Stop the program.
